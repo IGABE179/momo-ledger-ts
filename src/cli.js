@@ -1,5 +1,5 @@
 import { loadLedger, saveLedger } from "./storage.ts";
-import { addTransaction, listTransactions } from "./ledger.js";
+import { addTransaction, listTransactions } from "./ledger.ts";
 import { totalsByType, totalsByMonth, topContacts, totalFees } from "./summary.js";
 import { formatMoney, formatDate } from "./format.js";
 
