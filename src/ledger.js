@@ -1,4 +1,4 @@
-import { calculateFee } from "./fees.js";
+import { calculateFee } from "./fees.ts";
 
 export function addTransaction(ledger, tx) {
   const fee = calculateFee(tx.amount, tx.type);
