@@ -1,0 +1,9 @@
+{
+  "name": "momo-ledger",
+  "version": "1.0.0",
+  "description": "Mobile-money ledger: record send, receive, withdraw and airtime transactions and print summaries",
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.js"
+  }
+}

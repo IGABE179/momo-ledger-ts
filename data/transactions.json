@@ -1,0 +1,11 @@
+{
+  "owner": "Olga",
+  "balance": 151380,
+  "transactions": [
+    { "id": "1764583200000", "type": "receive", "amount": 200000, "fee": 0, "date": "2026-12-01T08:00:00.000Z", "contact": "Aline", "note": "Pocket money" },
+    { "id": "1764669600000", "type": "send", "amount": 15000, "fee": 250, "date": "2026-12-02T10:00:00.000Z", "contact": "Eric", "note": "Lunch" },
+    { "id": "1764756000000", "type": "airtime", "amount": 1000, "fee": 20, "date": "2026-12-03T12:00:00.000Z", "phone": "0788123456" },
+    { "id": "1764842400000", "type": "withdraw", "amount": 30000, "fee": 250, "date": "2026-12-04T14:00:00.000Z", "agentCode": "AG-4417" },
+    { "id": "1764928800000", "type": "send", "amount": 2000, "fee": 100, "date": "2026-12-05T16:00:00.000Z", "contact": "aline", "note": "Bus fare" }
+  ]
+}
