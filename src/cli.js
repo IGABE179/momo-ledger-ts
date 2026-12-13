@@ -1,6 +1,6 @@
 import { loadLedger, saveLedger } from "./storage.ts";
 import { addTransaction, listTransactions } from "./ledger.ts";
-import { totalsByType, totalsByMonth, topContacts, totalFees } from "./summary.js";
+import { totalsByType, totalsByMonth, topContacts, totalFees } from "./summary.ts";
 import { formatMoney, formatDate } from "./format.js";
 
 const FILE = new URL("../data/transactions.json", import.meta.url);
